@@ -27,11 +27,18 @@ Make sure you have MongoDB running locally, or map it to a remote database strin
 Inside the `backend/` folder, ensure your `.env` looks like this:
 ```env
 PORT=5000
-NODE_ENV=development
 MONGO_URI=mongodb://127.0.0.1:27017/nexora
-JWT_SECRET=super_secret_key
+JWT_SECRET=your_jwt_secret_key
+CLOUDINARY_CLOUD_NAME=cloudinary_token
+CLOUDINARY_API_KEY=Cloudinary_Api_key
+CLOUDINARY_API_SECRET=Cloudinary_Api_Secret
 RAZORPAY_KEY_ID=your_key_id
 RAZORPAY_KEY_SECRET=your_key_secret
+GMAIL_USER=your@gmail.com
+GMAIL_PASS=your gmail pass
+FRONTEND_URL=http://localhost:3000
+NODE_ENV=development
+HUGGINGFACE_API_TOKEN =HuggingFace_Api_token
 ```
 
 From the **root folder** `nexora/`, trigger a full install across environments:
